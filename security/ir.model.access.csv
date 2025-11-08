@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_csr_initiative_user,csr.initiative.user,model_csr_initiative,base.group_user,1,1,1,0
+access_csr_initiative_manager,csr.initiative.manager,model_csr_initiative,base.group_system,1,1,1,1
+access_csr_participation_user,csr.participation.user,model_csr_participation,base.group_user,1,1,1,1
+access_csr_participation_manager,csr.participation.manager,model_csr_participation,base.group_system,1,1,1,1
+access_csr_metric_user,csr.metric.user,model_csr_metric,base.group_user,1,0,0,0
+access_csr_metric_manager,csr.metric.manager,model_csr_metric,base.group_system,1,1,1,1
+access_csr_leaderboard_all,csr.leaderboard.all,model_csr_leaderboard,base.group_user,1,0,0,0
+access_csr_leaderboard_manager,csr.leaderboard.manager,model_csr_leaderboard,base.group_system,1,1,1,1
+access_csr_sdg_user,csr.sdg.user,model_csr_sdg,base.group_user,1,0,0,0
+access_csr_sdg_manager,csr.sdg.manager,model_csr_sdg,base.group_system,1,1,1,1

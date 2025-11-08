@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_impact_report_wizard_form" model="ir.ui.view">
+        <field name="name">csr.impact.report.wizard.form</field>
+        <field name="model">csr.impact.report.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Generate Impact Report">
+                <group>
+                    <field name="initiative_id"/>
+                    <field name="include_ai_insights"/>
+                    <field name="include_carbon_equivalents"/>
+                    <field name="report_format"/>
+                </group>
+                
+                <field name="report_html" widget="html" invisible="not report_html"/>
+                
+                <footer>
+                    <button string="Generate" name="action_generate" type="object" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Demo CSR Initiatives -->
+        <record id="demo_initiative_green_office" model="csr.initiative">
+            <field name="name">Green Office Challenge 2025</field>
+            <field name="category">environmental</field>
+            <field name="description">Reduce office carbon footprint by 30% through paperless workflows, recycling programs, and energy conservation.</field>
+            <field name="state">active</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=30)).strftime('%Y-%m-%d')"/>
+            <field name="end_date" eval="(DateTime.now() + timedelta(days=60)).strftime('%Y-%m-%d')"/>
+            <field name="target_type">carbon</field>
+            <field name="target_value">5000</field>
+            <field name="budget">15000.00</field>
+        </record>
+
+        <record id="demo_initiative_volunteer_week" model="csr.initiative">
+            <field name="name">Community Volunteer Week</field>
+            <field name="category">philanthropic</field>
+            <field name="description">Employees dedicate 500 hours to local community service projects including food banks, schools, and elderly care.</field>
+            <field name="state">active</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=7)).strftime('%Y-%m-%d')"/>
+            <field name="end_date" eval="(DateTime.now() + timedelta(days=23)).strftime('%Y-%m-%d')"/>
+            <field name="target_type">volunteer_hours</field>
+            <field name="target_value">500</field>
+            <field name="budget">5000.00</field>
+        </record>
+
+        <record id="demo_initiative_ethical_supply" model="csr.initiative">
+            <field name="name">Ethical Supply Chain Audit</field>
+            <field name="category">ethical</field>
+            <field name="description">Comprehensive review of supplier labor practices and fair trade compliance across all vendor relationships.</field>
+            <field name="state">draft</field>
+            <field name="start_date" eval="(DateTime.now() + timedelta(days=14)).strftime('%Y-%m-%d')"/>
+            <field name="end_date" eval="(DateTime.now() + timedelta(days=104)).strftime('%Y-%m-%d')"/>
+            <field name="target_type">people</field>
+            <field name="target_value">50</field>
+            <field name="budget">25000.00</field>
+        </record>
+
+        <record id="demo_initiative_local_economy" model="csr.initiative">
+            <field name="name">Local Business Partnership Program</field>
+            <field name="category">economic</field>
+            <field name="description">Shift 40% of procurement to local small businesses to strengthen regional economy and reduce transportation emissions.</field>
+            <field name="state">active</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=45)).strftime('%Y-%m-%d')"/>
+            <field name="end_date" eval="(DateTime.now() + timedelta(days=135)).strftime('%Y-%m-%d')"/>
+            <field name="target_type">donations</field>
+            <field name="target_value">40000</field>
+            <field name="budget">50000.00</field>
+        </record>
+
+        <record id="demo_initiative_tree_planting" model="csr.initiative">
+            <field name="name">Urban Reforestation Project</field>
+            <field name="category">environmental</field>
+            <field name="description">Plant 1,000 native trees in partnership with city parks department to combat urban heat island effect.</field>
+            <field name="state">completed</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=120)).strftime('%Y-%m-%d')"/>
+            <field name="end_date" eval="(DateTime.now() - timedelta(days=30)).strftime('%Y-%m-%d')"/>
+            <field name="target_type">trees</field>
+            <field name="target_value">1000</field>
+            <field name="budget">12000.00</field>
+        </record>
+
+        <!-- Demo Participation Records (requires employees to exist) -->
+        <!-- These will only be created if hr.employee records exist -->
+        
+    </data>
+</odoo>

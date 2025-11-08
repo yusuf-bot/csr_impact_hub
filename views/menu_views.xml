@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Root Menu -->
+    <menuitem id="menu_csr_root"
+              name="CSR Impact Hub"
+              sequence="10"
+              web_icon="csr_impact_hub,static/description/icon.png"/>
+    
+    <!-- Main Menus -->
+    <menuitem id="menu_csr_initiatives"
+              name="Initiatives"
+              parent="menu_csr_root"
+              sequence="10"/>
+    
+    <menuitem id="menu_csr_participation"
+              name="Participation"
+              parent="menu_csr_root"
+              sequence="20"/>
+    
+    <menuitem id="menu_csr_analytics"
+              name="Analytics"
+              parent="menu_csr_root"
+              sequence="30"/>
+    
+    <menuitem id="menu_csr_leaderboard"
+              name="Leaderboard"
+              parent="menu_csr_root"
+              sequence="40"/>
+    
+    <menuitem id="menu_csr_configuration"
+              name="Configuration"
+              parent="menu_csr_root"
+              sequence="100"/>
+    
+    <!-- Sub-menus -->
+    <menuitem id="menu_csr_initiative_list"
+              name="All Initiatives"
+              parent="menu_csr_initiatives"
+              action="action_csr_initiative"
+              sequence="10"/>
+    
+    <menuitem id="menu_csr_participation_list"
+              name="Employee Activities"
+              parent="menu_csr_participation"
+              action="action_csr_participation"
+              sequence="10"/>
+    
+    <menuitem id="menu_csr_dashboard"
+              name="Dashboard"
+              parent="menu_csr_analytics"
+              action="action_csr_dashboard"
+              sequence="10"/>
+    
+    <menuitem id="menu_csr_metrics"
+              name="Impact Metrics"
+              parent="menu_csr_analytics"
+              action="action_csr_metrics"
+              sequence="20"/>
+    
+    <menuitem id="menu_csr_leaderboard_view"
+              name="Rankings"
+              parent="menu_csr_leaderboard"
+              action="action_csr_leaderboard"
+              sequence="10"/>
+  
+</odoo>

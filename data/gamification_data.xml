@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!-- Gamification Goals -->
+        <record id="goal_definition_csr_participation" model="gamification.goal.definition">
+            <field name="name">CSR Participation</field>
+            <field name="description">Participate in CSR initiatives</field>
+            <field name="computation_mode">count</field>
+            <field name="model_id" ref="model_csr_participation"/>
+            <field name="condition">higher</field>
+            <field name="display_mode">progress</field>
+            <field name="suffix"> activities</field>
+        </record>
+
+        <record id="goal_definition_volunteer_hours" model="gamification.goal.definition">
+            <field name="name">Volunteer Hours</field>
+            <field name="description">Accumulate volunteer hours</field>
+            <field name="computation_mode">sum</field>
+            <field name="model_id" ref="model_csr_participation"/>
+            <field name="field_id" ref="field_csr_participation__actual_value"/>
+            <field name="condition">higher</field>
+            <field name="display_mode">progress</field>
+            <field name="suffix"> hours</field>
+            <field name="domain">[('activity_type', '=', 'volunteer')]</field>
+        </record>
+
+        <record id="goal_definition_carbon_saved" model="gamification.goal.definition">
+            <field name="name">Carbon Footprint Reduction</field>
+            <field name="description">Reduce carbon emissions</field>
+            <field name="computation_mode">sum</field>
+            <field name="model_id" ref="model_csr_participation"/>
+            <field name="field_id" ref="field_csr_participation__carbon_saved"/>
+            <field name="condition">higher</field>
+            <field name="display_mode">progress</field>
+            <field name="suffix"> kg CO₂</field>
+        </record>
+
+        <!-- Badges -->
+        <record id="badge_eco_warrior" model="gamification.badge">
+            <field name="name">🌱 Eco Warrior</field>
+            <field name="description">Saved 100kg of CO₂ emissions</field>
+        </record>
+
+        <record id="badge_community_champion" model="gamification.badge">
+            <field name="name">🤝 Community Champion</field>
+            <field name="description">Completed 50 volunteer hours</field>
+        </record>
+
+        <record id="badge_impact_hero" model="gamification.badge">
+            <field name="name">⭐ Impact Hero</field>
+            <field name="description">Participated in 10 CSR initiatives</field>
+        </record>
+
+        <record id="badge_sustainability_legend" model="gamification.badge">
+            <field name="name">🏆 Sustainability Legend</field>
+            <field name="description">Saved 500kg of CO₂ emissions</field>
+        </record>
+
+    </data>
+</odoo>

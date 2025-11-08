@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Dashboard Action -->
+    <record id="action_csr_dashboard" model="ir.actions.act_window">
+        <field name="name">CSR Dashboard</field>
+        <field name="res_model">csr.initiative</field>
+        <field name="view_mode">graph,pivot</field>
+        <field name="domain">[]</field>
+        <field name="context">{
+            'search_default_active': 1,
+        }</field>
+    </record>
+    
+    <!-- Graph View -->
+    <record id="view_csr_initiative_graph" model="ir.ui.view">
+        <field name="name">csr.initiative.graph</field>
+        <field name="model">csr.initiative</field>
+        <field name="arch" type="xml">
+            <graph string="CSR Analytics" type="bar" stacked="True">
+                <field name="category" type="row"/>
+                <field name="participant_count" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    
+    <!-- Pivot View -->
+    <record id="view_csr_initiative_pivot" model="ir.ui.view">
+        <field name="name">csr.initiative.pivot</field>
+        <field name="model">csr.initiative</field>
+        <field name="arch" type="xml">
+            <pivot string="CSR Analytics">
+                <field name="category" type="row"/>
+                <field name="state" type="col"/>
+                <field name="budget" type="measure"/>
+                <field name="spent" type="measure"/>
+                <field name="participant_count" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+</odoo>

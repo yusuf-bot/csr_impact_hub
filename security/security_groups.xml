@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="module_category_csr" model="ir.module.category">
+            <field name="name">CSR Impact Hub</field>
+        </record>
+    </data>
+</odoo>
